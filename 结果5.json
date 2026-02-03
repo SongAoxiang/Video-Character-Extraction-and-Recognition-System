@@ -1,0 +1,60 @@
+[
+  {
+    "character_id": "Person_0",
+    "segments": [
+      {
+        "start_ms": 3200.0,
+        "end_ms": 7440.0,
+        "start_time_str": "00:00:03",
+        "end_time_str": "00:00:07"
+      }
+    ],
+    "total_appearance_ms": 4240.0,
+    "total_appearance_str": "00:00:04"
+  },
+  {
+    "character_id": "Person_1",
+    "segments": [
+      {
+        "start_ms": 3200.0,
+        "end_ms": 7440.0,
+        "start_time_str": "00:00:03",
+        "end_time_str": "00:00:07"
+      }
+    ],
+    "total_appearance_ms": 4240.0,
+    "total_appearance_str": "00:00:04"
+  },
+  {
+    "character_id": "Person_3",
+    "segments": [
+      {
+        "start_ms": 53040.0,
+        "end_ms": 56320.0,
+        "start_time_str": "00:00:53",
+        "end_time_str": "00:00:56"
+      }
+    ],
+    "total_appearance_ms": 3280.0,
+    "total_appearance_str": "00:00:03"
+  },
+  {
+    "character_id": "Person_2",
+    "segments": [
+      {
+        "start_ms": 23920.0,
+        "end_ms": 25760.0,
+        "start_time_str": "00:00:23",
+        "end_time_str": "00:00:25"
+      },
+      {
+        "start_ms": 35600.0,
+        "end_ms": 36480.0,
+        "start_time_str": "00:00:35",
+        "end_time_str": "00:00:36"
+      }
+    ],
+    "total_appearance_ms": 2720.0,
+    "total_appearance_str": "00:00:02"
+  }
+]

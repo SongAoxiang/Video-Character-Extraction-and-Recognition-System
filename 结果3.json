@@ -1,0 +1,402 @@
+[
+  {
+    "character_id": "Person_6",
+    "segments": [
+      {
+        "start_ms": 17280.0,
+        "end_ms": 22160.0,
+        "start_time_str": "00:00:17",
+        "end_time_str": "00:00:22"
+      },
+      {
+        "start_ms": 36960.0,
+        "end_ms": 37760.0,
+        "start_time_str": "00:00:36",
+        "end_time_str": "00:00:37"
+      },
+      {
+        "start_ms": 40320.0,
+        "end_ms": 42160.0,
+        "start_time_str": "00:00:40",
+        "end_time_str": "00:00:42"
+      },
+      {
+        "start_ms": 52480.0,
+        "end_ms": 53600.0,
+        "start_time_str": "00:00:52",
+        "end_time_str": "00:00:53"
+      },
+      {
+        "start_ms": 60080.0,
+        "end_ms": 67040.0,
+        "start_time_str": "00:01:00",
+        "end_time_str": "00:01:07"
+      },
+      {
+        "start_ms": 80160.0,
+        "end_ms": 83840.0,
+        "start_time_str": "00:01:20",
+        "end_time_str": "00:01:23"
+      },
+      {
+        "start_ms": 86720.0,
+        "end_ms": 88080.0,
+        "start_time_str": "00:01:26",
+        "end_time_str": "00:01:28"
+      },
+      {
+        "start_ms": 93760.0,
+        "end_ms": 94320.0,
+        "start_time_str": "00:01:33",
+        "end_time_str": "00:01:34"
+      }
+    ],
+    "total_appearance_ms": 21200.0,
+    "total_appearance_str": "00:00:21"
+  },
+  {
+    "character_id": "Person_4",
+    "segments": [
+      {
+        "start_ms": 13920.0,
+        "end_ms": 15280.0,
+        "start_time_str": "00:00:13",
+        "end_time_str": "00:00:15"
+      },
+      {
+        "start_ms": 37840.0,
+        "end_ms": 39040.0,
+        "start_time_str": "00:00:37",
+        "end_time_str": "00:00:39"
+      },
+      {
+        "start_ms": 49680.0,
+        "end_ms": 58560.0,
+        "start_time_str": "00:00:49",
+        "end_time_str": "00:00:58"
+      },
+      {
+        "start_ms": 74400.0,
+        "end_ms": 79120.0,
+        "start_time_str": "00:01:14",
+        "end_time_str": "00:01:19"
+      },
+      {
+        "start_ms": 92560.0,
+        "end_ms": 95840.0,
+        "start_time_str": "00:01:32",
+        "end_time_str": "00:01:35"
+      }
+    ],
+    "total_appearance_ms": 19440.0,
+    "total_appearance_str": "00:00:19"
+  },
+  {
+    "character_id": "Person_5",
+    "segments": [
+      {
+        "start_ms": 13920.0,
+        "end_ms": 15280.0,
+        "start_time_str": "00:00:13",
+        "end_time_str": "00:00:15"
+      },
+      {
+        "start_ms": 24720.0,
+        "end_ms": 26080.0,
+        "start_time_str": "00:00:24",
+        "end_time_str": "00:00:26"
+      },
+      {
+        "start_ms": 34240.0,
+        "end_ms": 36720.0,
+        "start_time_str": "00:00:34",
+        "end_time_str": "00:00:36"
+      },
+      {
+        "start_ms": 74400.0,
+        "end_ms": 76000.0,
+        "start_time_str": "00:01:14",
+        "end_time_str": "00:01:16"
+      },
+      {
+        "start_ms": 79200.0,
+        "end_ms": 80080.0,
+        "start_time_str": "00:01:19",
+        "end_time_str": "00:01:20"
+      },
+      {
+        "start_ms": 85440.0,
+        "end_ms": 89760.0,
+        "start_time_str": "00:01:25",
+        "end_time_str": "00:01:29"
+      }
+    ],
+    "total_appearance_ms": 12000.0,
+    "total_appearance_str": "00:00:12"
+  },
+  {
+    "character_id": "Person_10",
+    "segments": [
+      {
+        "start_ms": 20080.0,
+        "end_ms": 22160.0,
+        "start_time_str": "00:00:20",
+        "end_time_str": "00:00:22"
+      },
+      {
+        "start_ms": 67760.0,
+        "end_ms": 68880.0,
+        "start_time_str": "00:01:07",
+        "end_time_str": "00:01:08"
+      },
+      {
+        "start_ms": 80160.0,
+        "end_ms": 83840.0,
+        "start_time_str": "00:01:20",
+        "end_time_str": "00:01:23"
+      }
+    ],
+    "total_appearance_ms": 6880.0,
+    "total_appearance_str": "00:00:06"
+  },
+  {
+    "character_id": "Person_13",
+    "segments": [
+      {
+        "start_ms": 42240.0,
+        "end_ms": 42960.0,
+        "start_time_str": "00:00:42",
+        "end_time_str": "00:00:42"
+      },
+      {
+        "start_ms": 58640.0,
+        "end_ms": 60000.0,
+        "start_time_str": "00:00:58",
+        "end_time_str": "00:01:00"
+      },
+      {
+        "start_ms": 80160.0,
+        "end_ms": 83840.0,
+        "start_time_str": "00:01:20",
+        "end_time_str": "00:01:23"
+      },
+      {
+        "start_ms": 93760.0,
+        "end_ms": 94320.0,
+        "start_time_str": "00:01:33",
+        "end_time_str": "00:01:34"
+      }
+    ],
+    "total_appearance_ms": 6320.0,
+    "total_appearance_str": "00:00:06"
+  },
+  {
+    "character_id": "Person_0",
+    "segments": [
+      {
+        "start_ms": 1600.0,
+        "end_ms": 7440.0,
+        "start_time_str": "00:00:01",
+        "end_time_str": "00:00:07"
+      }
+    ],
+    "total_appearance_ms": 5840.0,
+    "total_appearance_str": "00:00:05"
+  },
+  {
+    "character_id": "Person_9",
+    "segments": [
+      {
+        "start_ms": 20080.0,
+        "end_ms": 22160.0,
+        "start_time_str": "00:00:20",
+        "end_time_str": "00:00:22"
+      },
+      {
+        "start_ms": 80160.0,
+        "end_ms": 83840.0,
+        "start_time_str": "00:01:20",
+        "end_time_str": "00:01:23"
+      }
+    ],
+    "total_appearance_ms": 5760.0,
+    "total_appearance_str": "00:00:05"
+  },
+  {
+    "character_id": "Person_14",
+    "segments": [
+      {
+        "start_ms": 67760.0,
+        "end_ms": 68880.0,
+        "start_time_str": "00:01:07",
+        "end_time_str": "00:01:08"
+      },
+      {
+        "start_ms": 80160.0,
+        "end_ms": 83840.0,
+        "start_time_str": "00:01:20",
+        "end_time_str": "00:01:23"
+      },
+      {
+        "start_ms": 93760.0,
+        "end_ms": 94320.0,
+        "start_time_str": "00:01:33",
+        "end_time_str": "00:01:34"
+      }
+    ],
+    "total_appearance_ms": 5360.0,
+    "total_appearance_str": "00:00:05"
+  },
+  {
+    "character_id": "Person_7",
+    "segments": [
+      {
+        "start_ms": 18560.0,
+        "end_ms": 20000.0,
+        "start_time_str": "00:00:18",
+        "end_time_str": "00:00:20"
+      },
+      {
+        "start_ms": 32240.0,
+        "end_ms": 34160.0,
+        "start_time_str": "00:00:32",
+        "end_time_str": "00:00:34"
+      },
+      {
+        "start_ms": 45440.0,
+        "end_ms": 47040.0,
+        "start_time_str": "00:00:45",
+        "end_time_str": "00:00:47"
+      }
+    ],
+    "total_appearance_ms": 4960.0,
+    "total_appearance_str": "00:00:04"
+  },
+  {
+    "character_id": "Person_16",
+    "segments": [
+      {
+        "start_ms": 67760.0,
+        "end_ms": 68880.0,
+        "start_time_str": "00:01:07",
+        "end_time_str": "00:01:08"
+      },
+      {
+        "start_ms": 80160.0,
+        "end_ms": 83840.0,
+        "start_time_str": "00:01:20",
+        "end_time_str": "00:01:23"
+      }
+    ],
+    "total_appearance_ms": 4800.0,
+    "total_appearance_str": "00:00:04"
+  },
+  {
+    "character_id": "Person_1",
+    "segments": [
+      {
+        "start_ms": 5680.0,
+        "end_ms": 7440.0,
+        "start_time_str": "00:00:05",
+        "end_time_str": "00:00:07"
+      },
+      {
+        "start_ms": 10800.0,
+        "end_ms": 12560.0,
+        "start_time_str": "00:00:10",
+        "end_time_str": "00:00:12"
+      }
+    ],
+    "total_appearance_ms": 3520.0,
+    "total_appearance_str": "00:00:03"
+  },
+  {
+    "character_id": "Person_2",
+    "segments": [
+      {
+        "start_ms": 5680.0,
+        "end_ms": 7440.0,
+        "start_time_str": "00:00:05",
+        "end_time_str": "00:00:07"
+      },
+      {
+        "start_ms": 10800.0,
+        "end_ms": 12560.0,
+        "start_time_str": "00:00:10",
+        "end_time_str": "00:00:12"
+      }
+    ],
+    "total_appearance_ms": 3520.0,
+    "total_appearance_str": "00:00:03"
+  },
+  {
+    "character_id": "Person_12",
+    "segments": [
+      {
+        "start_ms": 28800.0,
+        "end_ms": 30480.0,
+        "start_time_str": "00:00:28",
+        "end_time_str": "00:00:30"
+      },
+      {
+        "start_ms": 82000.0,
+        "end_ms": 83840.0,
+        "start_time_str": "00:01:22",
+        "end_time_str": "00:01:23"
+      }
+    ],
+    "total_appearance_ms": 3520.0,
+    "total_appearance_str": "00:00:03"
+  },
+  {
+    "character_id": "Person_3",
+    "segments": [
+      {
+        "start_ms": 5840.0,
+        "end_ms": 7440.0,
+        "start_time_str": "00:00:05",
+        "end_time_str": "00:00:07"
+      },
+      {
+        "start_ms": 10800.0,
+        "end_ms": 12400.0,
+        "start_time_str": "00:00:10",
+        "end_time_str": "00:00:12"
+      }
+    ],
+    "total_appearance_ms": 3200.0,
+    "total_appearance_str": "00:00:03"
+  },
+  {
+    "character_id": "Person_8",
+    "segments": [
+      {
+        "start_ms": 20080.0,
+        "end_ms": 22160.0,
+        "start_time_str": "00:00:20",
+        "end_time_str": "00:00:22"
+      },
+      {
+        "start_ms": 82000.0,
+        "end_ms": 82960.0,
+        "start_time_str": "00:01:22",
+        "end_time_str": "00:01:22"
+      }
+    ],
+    "total_appearance_ms": 3040.0,
+    "total_appearance_str": "00:00:03"
+  },
+  {
+    "character_id": "Person_15",
+    "segments": [
+      {
+        "start_ms": 68000.0,
+        "end_ms": 68880.0,
+        "start_time_str": "00:01:08",
+        "end_time_str": "00:01:08"
+      }
+    ],
+    "total_appearance_ms": 880.0,
+    "total_appearance_str": "00:00:00"
+  }
+]

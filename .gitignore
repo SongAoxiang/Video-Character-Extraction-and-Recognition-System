@@ -9,7 +9,6 @@ Thumbs.db
 
 # Project specific
 video/
-结果*.json
 sample_output.json
 
 # Environment
