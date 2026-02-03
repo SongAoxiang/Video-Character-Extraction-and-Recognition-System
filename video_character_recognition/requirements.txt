@@ -1,9 +1,0 @@
-# 基础 AI 依赖
-insightface
-# 针对 CUDA 11.8 推荐使用 1.16.0 版本以避免 cublasLt64_12.dll 缺失错误
-onnxruntime-gpu==1.16.0
-opencv-python
-scikit-learn
-numpy
-tqdm
-pandas
