@@ -1,0 +1,22 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Project specific
+video/
+结果*.json
+sample_output.json
+
+# Environment
+.venv/
+env/
+venv/
+.env
+
+# Models (InsightFace will download them automatically)
+.insightface/
